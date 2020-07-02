@@ -30,8 +30,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
    ![7](https://user-images.githubusercontent.com/62318886/86364808-db687000-bca2-11ea-891a-a96d165504b1.PNG)
 
-7. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph25@gmail.com dan password :  
-   wawa seperti gambar dibawah ini : 
+7. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph25@gmail.com dan password :  wawa seperti gambar dibawah ini : 
 
    ![8](https://user-images.githubusercontent.com/62318886/86364812-dd323380-bca2-11ea-9c13-5c2eed88d0a8.PNG)
 
@@ -45,4 +44,4 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
    
    Maka akan muncul peringatan seperti dibawah ini : 
 
-   ![11](https://user-images.githubusercontent.com/62318886/86364824-e3c0ab00-bca2-11ea-8473-30f860010a09.PNG)
+  
