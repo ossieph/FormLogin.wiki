@@ -42,6 +42,6 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
    ![10](https://user-images.githubusercontent.com/62318886/86364817-e15e5100-bca2-11ea-97ba-85cb4498938c.PNG)
    
-   Maka akan muncul peringatan seperti dibawah ini : 
+   Maka akan muncul peringatan Gagal seperti dibawah ini : 
 
   
