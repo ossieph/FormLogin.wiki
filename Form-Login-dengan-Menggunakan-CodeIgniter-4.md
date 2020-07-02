@@ -23,22 +23,26 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 5. Membuat file baru didalam direktori app/models dengan nama "Personal_m.php". Pada file ini berfungsi untuk menyimpan Model, dan komponen terkain   
    dengan databse atau penyimpanan.
 
+   ![4](https://user-images.githubusercontent.com/62318886/86364800-d9061600-bca2-11ea-8bdf-ed77eb196932.PNG)
 
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dasbord.php" didalam direktori app/views. File ini digunakan untuk 
    menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dasbord ini.
 
+   ![7](https://user-images.githubusercontent.com/62318886/86364808-db687000-bca2-11ea-891a-a96d165504b1.PNG)
 
 7. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph25@gmail.com dan password :  
    wawa seperti gambar dibawah ini : 
 
+   ![8](https://user-images.githubusercontent.com/62318886/86364812-dd323380-bca2-11ea-9c13-5c2eed88d0a8.PNG)
 
    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dasbord yang telah dibuat seperti gambar dibawah ini  
 
-
+   ![9](https://user-images.githubusercontent.com/62318886/86364814-defbf700-bca2-11ea-9f81-f04170ab4190.PNG)
 
 8. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini : 
 
-
-
-
+   ![10](https://user-images.githubusercontent.com/62318886/86364817-e15e5100-bca2-11ea-97ba-85cb4498938c.PNG)
+   
    Maka akan muncul peringatan seperti dibawah ini : 
+
+   ![11](https://user-images.githubusercontent.com/62318886/86364824-e3c0ab00-bca2-11ea-8473-30f860010a09.PNG)
