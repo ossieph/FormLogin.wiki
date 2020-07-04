@@ -2,12 +2,12 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
 1. Pertama, membuat database terlebih dahulu dengan nama "login", kemudian membuat tabel dengan nama "users".
 
-   
+   ![1](https://user-images.githubusercontent.com/62318886/86505516-cf3df900-bdef-11ea-9f38-143c19ce258a.PNG)
 
 2. Selanjutnya melakukan konfigurasi koneksi database pada framework CodeIgniter, dengan membuka file .env, kemudian pada bagian hostname diganti 
    menjadi 'localhost, username menjadi "root", bagian password dikosongi, dan pada bagian database diganti dengan "login".
 
-   
+   ![3](https://user-images.githubusercontent.com/62318886/86505517-d6650700-bdef-11ea-8f5b-dd5ce1979198.PNG)
 
 3. Membuat file baru didalam direktosi app/views dengan nama "login.php". File ini berfungsi untuk menampilkan halaman login.
 
