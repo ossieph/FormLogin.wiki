@@ -22,7 +22,6 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
    ![7](https://user-images.githubusercontent.com/62318886/86505537-162bee80-bdf0-11ea-887c-06ae8d165e0d.PNG)
 
-    
    ![8](https://user-images.githubusercontent.com/62318886/86505538-1a580c00-bdf0-11ea-94cd-96c57105aad7.PNG)
 
 5. Membuat file baru didalam direktori app/models dengan nama "UsersModel.php". Pada file ini berfungsi untuk menyimpan Model, dan komponen terkait dengan databse atau penyimpanan.
@@ -32,31 +31,32 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk 
    menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dasbord ini.
 
-
+   ![18](https://user-images.githubusercontent.com/62318886/86505698-59875c80-bdf2-11ea-880e-74a425924081.PNG)
 
 7. Setelah membuat tampilan dari dashboard, membuat file Controller dashboardnya di direktori app/controller dengan nama Dashboard.php.
 
+   ![10](https://user-images.githubusercontent.com/62318886/86505700-660bb500-bdf2-11ea-91f8-cec9cb8254ed.PNG)
 
 
 8. Selanjutnya membuat tampilan Registrasi didalam direktori app/view, dengan code sebagai berikut :
 
-
+   ![11](https://user-images.githubusercontent.com/62318886/86505713-8e93af00-bdf2-11ea-9193-c55f939fb00a.PNG)
 
 9. Dan ini halaman Register yang ditampilkan di browser:
 
-
+   ![17](https://user-images.githubusercontent.com/62318886/86505707-7c197580-bdf2-11ea-884d-08b5fd6aa6ab.PNG)
 
 10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password :  ossieph26@gmail.com seperti gambar dibawah ini : 
 
   
 
-   Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dasbord yang telah dibuat seperti gambar dibawah ini  
+    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dasbord yang telah dibuat seperti gambar dibawah ini  
 
    
 11. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini : 
 
    
    
-   Maka akan muncul peringatan Gagal dan akan tetap di halam login seperti dibawah ini : 
+    Maka akan muncul peringatan Gagal dan akan tetap di halam login seperti dibawah ini : 
 
    
