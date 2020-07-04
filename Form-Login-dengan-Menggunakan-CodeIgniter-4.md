@@ -28,7 +28,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 5. Membuat file baru didalam direktori app/models dengan nama "UsersModel.php". Pada file ini berfungsi untuk menyimpan Model, dan komponen terkain   
    dengan databse atau penyimpanan.
 
-   
+   ![9](https://user-images.githubusercontent.com/62318886/86505554-4ecbc800-bdf0-11ea-91c8-8aaaaedc8c05.PNG)
 
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk 
    menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dasbord ini.
