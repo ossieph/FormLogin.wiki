@@ -29,7 +29,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
    ![9](https://user-images.githubusercontent.com/62318886/86505554-4ecbc800-bdf0-11ea-91c8-8aaaaedc8c05.PNG)
 
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk 
-   menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dasbord ini.
+   menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
 
    ![18](https://user-images.githubusercontent.com/62318886/86505698-59875c80-bdf2-11ea-880e-74a425924081.PNG)
 
@@ -50,7 +50,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
     ![13](https://user-images.githubusercontent.com/62318886/86505744-c6025b80-bdf2-11ea-8842-cad6ebaabb2b.PNG)
 
-    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dasbord yang telah dibuat seperti gambar dibawah ini  
+    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini  
 
     ![14](https://user-images.githubusercontent.com/62318886/86505745-c69af200-bdf2-11ea-9a43-5b469e38c367.PNG)
 
@@ -58,6 +58,6 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
     ![15](https://user-images.githubusercontent.com/62318886/86505747-c7cc1f00-bdf2-11ea-9a22-1cdd3f2adde3.PNG)
    
-    Maka akan muncul peringatan Gagal dan akan tetap di halam login seperti dibawah ini : 
+    Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini : 
 
-   ![16](https://user-images.githubusercontent.com/62318886/86505749-c864b580-bdf2-11ea-980e-12a593326771.PNG)
+    ![16](https://user-images.githubusercontent.com/62318886/86505749-c864b580-bdf2-11ea-980e-12a593326771.PNG)
