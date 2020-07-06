@@ -49,9 +49,9 @@
 
     ![18](https://user-images.githubusercontent.com/62318886/86556117-954e2d80-bf7c-11ea-8ad9-75a275e90748.PNG)
  
-   Jika email dan password tersedia di database yang dibuat diatas, maka login akan berhasil dan akan menampilan file dashboard yang telah dibuat diatas  
+    Jika email dan password tersedia di database yang dibuat diatas, maka login akan berhasil dan akan menampilan file dashboard yang telah dibuat diatas  
 
-   ![14](https://user-images.githubusercontent.com/62318886/86556149-ab5bee00-bf7c-11ea-8a89-da289a6ab020.PNG)
+    ![14](https://user-images.githubusercontent.com/62318886/86556149-ab5bee00-bf7c-11ea-8a89-da289a6ab020.PNG)
 
 11. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini : 
 
