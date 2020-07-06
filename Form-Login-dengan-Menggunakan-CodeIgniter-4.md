@@ -47,9 +47,9 @@
 
 10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password :  ossieph26@gmail.com seperti gambar dibawah ini : 
 
-   ![18](https://user-images.githubusercontent.com/62318886/86556117-954e2d80-bf7c-11ea-8ad9-75a275e90748.PNG)
+    ![18](https://user-images.githubusercontent.com/62318886/86556117-954e2d80-bf7c-11ea-8ad9-75a275e90748.PNG)
  
-    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini  
+   Jika email dan password tersedia di database yang dibuat diatas, maka login akan berhasil dan akan menampilan file dashboard yang telah dibuat diatas  
 
    ![14](https://user-images.githubusercontent.com/62318886/86556149-ab5bee00-bf7c-11ea-8a89-da289a6ab020.PNG)
 
