@@ -31,7 +31,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk 
    menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
 
-   ![18](https://user-images.githubusercontent.com/62318886/86505698-59875c80-bdf2-11ea-880e-74a425924081.PNG)
+   
 
 7. Setelah membuat tampilan dari dashboard, membuat file Controller dashboardnya di direktori app/controller dengan nama Dashboard.php.
 
