@@ -1,4 +1,4 @@
-Membuat Form Login dengan Menggunakan CodeIgniter 4
+**Membuat Form Login dengan Menggunakan CodeIgniter 4**
 
 1. Pertama, membuat database terlebih dahulu dengan nama "login", kemudian membuat tabel dengan nama "users".
 
@@ -31,7 +31,7 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 6. Selanjutnya membuat dasbord-nya, dengan cara membuat file baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk 
    menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
 
-   
+   ![13](https://user-images.githubusercontent.com/62318886/86556045-5a4bfa00-bf7c-11ea-84d7-94ae108c4955.PNG)
 
 7. Setelah membuat tampilan dari dashboard, membuat file Controller dashboardnya di direktori app/controller dengan nama Dashboard.php.
 
@@ -43,16 +43,21 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
    ![11](https://user-images.githubusercontent.com/62318886/86505713-8e93af00-bdf2-11ea-9193-c55f939fb00a.PNG)
 
 9. Dan ini halaman Register yang ditampilkan di browser:
-
-   
+  
+   ![17](https://user-images.githubusercontent.com/62318886/86556092-7d76a980-bf7c-11ea-849d-c0e60c54cead.PNG)
 
 10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password :  ossieph26@gmail.com seperti gambar dibawah ini : 
 
-
+   ![18](https://user-images.githubusercontent.com/62318886/86556117-954e2d80-bf7c-11ea-8ad9-75a275e90748.PNG)
+ 
     Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini  
 
+   ![14](https://user-images.githubusercontent.com/62318886/86556149-ab5bee00-bf7c-11ea-8a89-da289a6ab020.PNG)
 
 11. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini : 
 
+    ![15](https://user-images.githubusercontent.com/62318886/86556140-a5660d00-bf7c-11ea-9ea1-b6c75b7e0d41.PNG)
    
     Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini : 
+
+    ![16](https://user-images.githubusercontent.com/62318886/86556147-aa2ac100-bf7c-11ea-9199-efe6de5e462e.PNG)
