@@ -44,20 +44,15 @@ Membuat Form Login dengan Menggunakan CodeIgniter 4
 
 9. Dan ini halaman Register yang ditampilkan di browser:
 
-   ![17](https://user-images.githubusercontent.com/62318886/86505707-7c197580-bdf2-11ea-884d-08b5fd6aa6ab.PNG)
+   
 
 10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password :  ossieph26@gmail.com seperti gambar dibawah ini : 
 
-    ![13](https://user-images.githubusercontent.com/62318886/86505744-c6025b80-bdf2-11ea-8842-cad6ebaabb2b.PNG)
 
     Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini  
 
-    ![14](https://user-images.githubusercontent.com/62318886/86505745-c69af200-bdf2-11ea-9a43-5b469e38c367.PNG)
 
 11. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini : 
 
-    ![15](https://user-images.githubusercontent.com/62318886/86505747-c7cc1f00-bdf2-11ea-9a22-1cdd3f2adde3.PNG)
    
     Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini : 
-
-    ![16](https://user-images.githubusercontent.com/62318886/86505749-c864b580-bdf2-11ea-980e-12a593326771.PNG)
