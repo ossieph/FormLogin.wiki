@@ -37,7 +37,6 @@
 
    ![10](https://user-images.githubusercontent.com/62318886/86505700-660bb500-bdf2-11ea-91f8-cec9cb8254ed.PNG)
 
-
 8. Selanjutnya membuat tampilan Registrasi didalam direktori app/view, dengan code sebagai berikut :
 
    ![11](https://user-images.githubusercontent.com/62318886/86505713-8e93af00-bdf2-11ea-9193-c55f939fb00a.PNG)
