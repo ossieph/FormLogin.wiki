@@ -12,10 +12,11 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    b. Menambahkan fungsi register pada controler Users.php di app/Controllers
 
-      
+      ![38](https://user-images.githubusercontent.com/62318886/87298768-f0f85800-c534-11ea-9470-d7b82acf217b.PNG)
 
-   c. Kemudian menambahkan fungsi beforeUpdate dan beforeInsert pada TambahModel.php di app/Models
+   c. Kemudian menambahkan fungsi beforeUpdate dan beforeInsert pada UserModel.php di app/Models
 
+           
 
    d. Dan ini merupakan tampilan dari tambah akun dengan mengklik link "Tambah Akun"
 
