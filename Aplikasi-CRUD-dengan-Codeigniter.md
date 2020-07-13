@@ -34,7 +34,7 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
       ![20](https://user-images.githubusercontent.com/62318886/87300695-7e897700-c538-11ea-8b5e-292fc99c330f.PNG)
 
-   c. Selanjutnya membuat view dengan nama file edit_user_view.php untuk form edit data
+   c. Selanjutnya menambahkan fungsi edituser dan update user kedalam TambahModel.php
  
       ![22](https://user-images.githubusercontent.com/62318886/87300711-877a4880-c538-11ea-99aa-74019f1ce060.PNG)
  
