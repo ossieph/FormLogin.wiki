@@ -90,16 +90,28 @@ Contoh Gambar saat menjalankan Program
 
   1. Menambahkan data baru terlebih dahulu.
 
-  2. Kemudian jika saat menambahkan data berhasil akan muncul tulisa "Register Berhasil".
+     ![31](https://user-images.githubusercontent.com/62318886/87304662-5cdfbe00-c53f-11ea-8981-bdd6cfbe5d6a.PNG)
 
-  3. Melakukan login
+  2. Kemudian jika saat menambahkan data berhasil akan muncul tulisa "Register Berhasil". Kemudian melakukan login
 
-  4. Saat berhasil login maka akan sistem akan membaca data - data yang terdapat di dalam database.
+     ![32](https://user-images.githubusercontent.com/62318886/87304679-62d59f00-c53f-11ea-905e-edaed29db9af.PNG)
 
-  5. Setelah itu jika ingin menupdate data klik "edit" maka akn muncul halaman berikut ini.
+  3. Saat berhasil login maka akan sistem akan membaca data - data yang terdapat di dalam database.
 
-  6. Saat selesai mengupdate data maka data akan muncul seperti gambar di bawah ini.
+     ![33](https://user-images.githubusercontent.com/62318886/87304753-7f71d700-c53f-11ea-87e5-eba5dd68a1f0.PNG)
 
-  7. Selanjutnya Menghapus salah satu data, saat mengklik "delete" maka akan muncul kotak dialog seperti gambar dibawah ini.
+  4. Setelah itu jika ingin menupdate data klik "edit" maka akn muncul halaman berikut ini.
 
-  8. Dan ini adalah gambar data diatas yang berhasil dihapus.
+     ![33](https://user-images.githubusercontent.com/62318886/87304753-7f71d700-c53f-11ea-87e5-eba5dd68a1f0.PNG)
+
+  5. Saat selesai mengupdate data maka data akan muncul seperti gambar di bawah ini.
+
+    ![35](https://user-images.githubusercontent.com/62318886/87304796-931d3d80-c53f-11ea-8231-cea7ee618c06.PNG)
+
+  6. Selanjutnya Menghapus salah satu data, saat mengklik "delete" maka akan muncul kotak dialog seperti gambar dibawah ini.
+   
+    ![36](https://user-images.githubusercontent.com/62318886/87304806-97495b00-c53f-11ea-91e7-f8e3bd130b76.PNG)
+
+  7. Dan ini adalah gambar data diatas yang berhasil dihapus.
+
+     ![37](https://user-images.githubusercontent.com/62318886/87304810-99131e80-c53f-11ea-976f-e2e165298442.PNG)
