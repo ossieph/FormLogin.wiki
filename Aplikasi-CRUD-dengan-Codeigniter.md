@@ -50,18 +50,22 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    a. Menambahkan link untuk aksi delete pada dasboard.php.
 
+      ![19](https://user-images.githubusercontent.com/62318886/87302430-957d9880-c53b-11ea-8399-3bcbd34b70ad.PNG)
 
 
    b. Selanjutnya menambahkan fungsi delete di dalam controler Dashboard.php
 
-
+      ![27](https://user-images.githubusercontent.com/62318886/87302472-ac23ef80-c53b-11ea-933d-bab4e0a25d01.PNG)
 
    c. Menambahkan fungsi deleteUser pada file TambahModel.php untuk menghapus data dengan parameter id
 
-
+      ![28](https://user-images.githubusercontent.com/62318886/87302490-b1813a00-c53b-11ea-9b6c-6260ac239b7f.PNG)
 
    d. Saat akan menghapus data maka akan muncul kotak dialog seperti gambar dibawah ini 
 
+       ![36](https://user-images.githubusercontent.com/62318886/87302578-d4135300-c53b-11ea-9b48-9511f800146f.PNG)
+   
+       ![37](https://user-images.githubusercontent.com/62318886/87302589-d9709d80-c53b-11ea-9d51-8c2eb2470fbd.PNG)
 
 
 4. Read - Membaca Data
