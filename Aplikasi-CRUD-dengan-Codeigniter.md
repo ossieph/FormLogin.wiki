@@ -63,9 +63,6 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    d. Saat akan menghapus data maka akan muncul kotak dialog seperti gambar dibawah ini 
 
-       ![36](https://user-images.githubusercontent.com/62318886/87302578-d4135300-c53b-11ea-9b48-9511f800146f.PNG)
-   
-       ![37](https://user-images.githubusercontent.com/62318886/87302589-d9709d80-c53b-11ea-9d51-8c2eb2470fbd.PNG)
 
 
 4. Read - Membaca Data
