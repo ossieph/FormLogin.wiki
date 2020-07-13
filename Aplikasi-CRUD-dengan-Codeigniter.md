@@ -85,3 +85,21 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
       ![19](https://user-images.githubusercontent.com/62318886/87303655-b6df8400-c53d-11ea-9856-dc2ae853789e.PNG)
 
 
+
+Contoh Gambar saat menjalankan Program
+
+  1. Menambahkan data baru terlebih dahulu.
+
+  2. Kemudian jika saat menambahkan data berhasil akan muncul tulisa "Register Berhasil".
+
+  3. Melakukan login
+
+  4. Saat berhasil login maka akan sistem akan membaca data - data yang terdapat di dalam database.
+
+  5. Setelah itu jika ingin menupdate data klik "edit" maka akn muncul halaman berikut ini.
+
+  6. Saat selesai mengupdate data maka data akan muncul seperti gambar di bawah ini.
+
+  7. Selanjutnya Menghapus salah satu data, saat mengklik "delete" maka akan muncul kotak dialog seperti gambar dibawah ini.
+
+  8. Dan ini adalah gambar data diatas yang berhasil dihapus.
