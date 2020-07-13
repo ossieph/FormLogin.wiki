@@ -19,8 +19,10 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
       ![9](https://user-images.githubusercontent.com/62318886/87298995-6b28dc80-c535-11ea-88ac-0d22db13d470.PNG)     
 
    d. Dan ini merupakan tampilan dari tambah akun dengan mengklik link "Tambah Akun"
-
-      
+  
+      ![39](https://user-images.githubusercontent.com/62318886/87300301-cd82dc80-c537-11ea-81cb-8340e955b2fa.PNG)
+   
+      ![31](https://user-images.githubusercontent.com/62318886/87300382-e9867e00-c537-11ea-8a61-ce1b58b4faa9.PNG)
 
 2. Update Data
 
