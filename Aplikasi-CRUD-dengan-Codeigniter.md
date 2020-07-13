@@ -102,15 +102,15 @@ Contoh Gambar saat menjalankan Program
 
   4. Setelah itu jika ingin menupdate data klik "edit" maka akn muncul halaman berikut ini.
 
-     ![33](https://user-images.githubusercontent.com/62318886/87304753-7f71d700-c53f-11ea-87e5-eba5dd68a1f0.PNG)
+     ![34](https://user-images.githubusercontent.com/62318886/87305015-fa3af200-c53f-11ea-8337-5f984cf55522.PNG)
 
   5. Saat selesai mengupdate data maka data akan muncul seperti gambar di bawah ini.
 
-    ![35](https://user-images.githubusercontent.com/62318886/87304796-931d3d80-c53f-11ea-8231-cea7ee618c06.PNG)
+     ![35](https://user-images.githubusercontent.com/62318886/87305022-fdce7900-c53f-11ea-9071-334cee699e6b.PNG)
 
   6. Selanjutnya Menghapus salah satu data, saat mengklik "delete" maka akan muncul kotak dialog seperti gambar dibawah ini.
    
-    ![36](https://user-images.githubusercontent.com/62318886/87304806-97495b00-c53f-11ea-91e7-f8e3bd130b76.PNG)
+    ![36](https://user-images.githubusercontent.com/62318886/87305031-0030d300-c540-11ea-9055-ced293aeada7.PNG)
 
   7. Dan ini adalah gambar data diatas yang berhasil dihapus.
 
