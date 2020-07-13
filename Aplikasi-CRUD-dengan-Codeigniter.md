@@ -60,17 +60,18 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
 4. Read - Membaca Data
 
-  a. Membuat file model terlebih dahulu dengan nama TambahModel.php di app/Models
+   a. Membuat file model terlebih dahulu dengan nama TambahModel.php di app/Models
 
 
 
-  b. Membuat file Controller dengan nama Dashboard.php di App/Controller
+   b. Membuat file Controller dengan nama Dashboard.php di App/Controller
 
 
-     Pada code diatas terdapat fungsi getUser tanpa menggunakan parameter id, maka data yang akan ditampilkan semua baris. Dan data tersebut disimpan pada variabel $data['users'] dan  data tersebut akan dikirimkan ke view untuk ditampilkan. 
+     Pada code diatas terdapat fungsi getUser tanpa menggunakan parameter id, maka data yang akan ditampilkan semua baris. Dan data tersebut 
+     disimpan pada variabel $data['users'] dan  data tersebut akan dikirimkan ke view untuk ditampilkan. 
 
 
-  c. Membuat file view dengan nama dasbord.php di app/Views. Data hasil query dalam variabel $user yang akan ditampilkan melalui peruntah foreach.
+   c. Membuat file view dengan nama dasbord.php di app/Views. Data hasil query dalam variabel $user yang akan ditampilkan melalui peruntah foreach.
 
  
 
