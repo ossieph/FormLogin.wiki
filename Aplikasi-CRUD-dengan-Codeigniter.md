@@ -1,1 +1,79 @@
 Langkah - Langkah membuat Aplikasi CRUD Codeigniter
+
+1. Creat - Membuat Data Baru
+
+   Untuk Menambahkan Data Baru, terlebih dahulu membuat sebuah view dan fungsi baru pada Controller Users.php
+
+   a. Membuat file register.php di app/views
+
+
+
+     View diatas berisi form HTML dengan action mengarah ke url register.
+
+   b. Menambahkan fungsi register pada controler Users.php di app/Controllers
+
+
+
+   c. Kemudian menambahkan fungsi beforeUpdate dan beforeInsert pada TambahModel.php di app/Models
+
+
+   d. Dan ini merupakan tampilan dari tambah akun dengan mengklik link "Tambah Akun"
+
+
+
+2. Update Data
+
+   a. Untuk update data, terlebih dahulu menambahkan link untuk memanggil form edit yang ditampilkan pada dashbord.php di app/Views seperti gambar dibawah ini :
+
+
+
+      
+   b. Kemudian menambahkan fungsi edit dan update di controller Dashboard.php. Pada code dibawah terdapat fungsi edit yang digunakan untuk menampilkan form untuk mengedit data, dan fungsi update digunakan utnuk mengupdate data dari form ke database.
+
+
+
+   c. Selanjutnya membuat view dengan nama file edit_user_view.php untuk form edit data
+
+
+
+   d. Ini merupakan tampilan dari Update data
+
+
+
+3. Delete - Mengapus Data
+
+   a. Menambahkan link untuk aksi delete pada dasboard.php.
+
+
+
+   b. Selanjutnya menambahkan fungsi delete di dalam controler Dashboard.php
+
+
+
+   c. Menambahkan fungsi deleteUser pada file TambahModel.php untuk menghapus data dengan parameter id
+
+
+
+   d. Saat akan menghapus data maka akan muncul kotak dialog seperti gambar dibawah ini 
+
+
+
+4. Read - Membaca Data
+
+  a. Membuat file model terlebih dahulu dengan nama TambahModel.php di app/Models
+
+
+
+  b. Membuat file Controller dengan nama Dashboard.php di App/Controller
+
+
+
+    Pada code diatas terdapat fungsi getUser tanpa menggunakan parameter id, maka data yang akan ditampilkan semua barus. Dan data terrsebut disimpan pada variabel $data['users'] dan data tersebut akan dikirimkan ke view untuk ditampilkan.
+
+
+
+   Membuat file view dengan nama dasbord.php di app/Views. Data hasil query dalam variabel $user yang akan ditampilkan melalui peruntah foreach.
+
+ 
+
+
