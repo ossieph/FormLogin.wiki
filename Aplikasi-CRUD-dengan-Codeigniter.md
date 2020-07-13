@@ -71,17 +71,17 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    a. Membuat file model terlebih dahulu dengan nama TambahModel.php di app/Models
 
-
+      ![40](https://user-images.githubusercontent.com/62318886/87303636-b1823980-c53d-11ea-86cd-28dae47ea11a.PNG)
 
    b. Membuat file Controller dengan nama Dashboard.php di App/Controller
-
+ 
+      ![41](https://user-images.githubusercontent.com/62318886/87303645-b3e49380-c53d-11ea-8334-e39cd94468cf.PNG)
 
      Pada code diatas terdapat fungsi getUser tanpa menggunakan parameter id, maka data yang akan ditampilkan semua baris. Dan data tersebut 
      disimpan pada variabel $data['users'] dan  data tersebut akan dikirimkan ke view untuk ditampilkan. 
 
-
    c. Membuat file view dengan nama dasbord.php di app/Views. Data hasil query dalam variabel $user yang akan ditampilkan melalui peruntah foreach.
-
  
+      ![19](https://user-images.githubusercontent.com/62318886/87303655-b6df8400-c53d-11ea-9856-dc2ae853789e.PNG)
 
 
