@@ -16,11 +16,11 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    c. Kemudian menambahkan fungsi beforeUpdate dan beforeInsert pada UserModel.php di app/Models
 
-           
+      ![9](https://user-images.githubusercontent.com/62318886/87298995-6b28dc80-c535-11ea-88ac-0d22db13d470.PNG)     
 
    d. Dan ini merupakan tampilan dari tambah akun dengan mengklik link "Tambah Akun"
 
-
+      
 
 2. Update Data
 
