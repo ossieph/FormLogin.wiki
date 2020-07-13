@@ -110,7 +110,7 @@ Contoh Gambar saat menjalankan Program
 
   6. Selanjutnya Menghapus salah satu data, saat mengklik "delete" maka akan muncul kotak dialog seperti gambar dibawah ini.
    
-    ![36](https://user-images.githubusercontent.com/62318886/87305031-0030d300-c540-11ea-9055-ced293aeada7.PNG)
+     ![36](https://user-images.githubusercontent.com/62318886/87305163-3c643380-c540-11ea-8bf8-b7d27214a710.PNG)
 
   7. Dan ini adalah gambar data diatas yang berhasil dihapus.
 
