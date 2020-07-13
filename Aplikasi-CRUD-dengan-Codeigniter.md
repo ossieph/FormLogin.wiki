@@ -28,17 +28,16 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
    a. Untuk update data, terlebih dahulu menambahkan link untuk memanggil form edit yang ditampilkan pada dashbord.php di app/Views seperti gambar dibawah ini :
 
-
-
+      ![20](https://user-images.githubusercontent.com/62318886/87300621-5b5ec780-c538-11ea-9e04-2b7f9f10a41a.PNG)
       
    b. Kemudian menambahkan fungsi edit dan update di controller Dashboard.php. Pada code dibawah terdapat fungsi edit yang digunakan untuk menampilkan form untuk mengedit data, dan fungsi update digunakan utnuk mengupdate data dari form ke database.
 
-
+      ![20](https://user-images.githubusercontent.com/62318886/87300695-7e897700-c538-11ea-8b5e-292fc99c330f.PNG)
 
    c. Selanjutnya membuat view dengan nama file edit_user_view.php untuk form edit data
-
-
-
+ 
+      ![22](https://user-images.githubusercontent.com/62318886/87300711-877a4880-c538-11ea-99aa-74019f1ce060.PNG)
+ 
    d. Ini merupakan tampilan dari Update data
 
 
