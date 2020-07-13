@@ -40,7 +40,11 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
  
    d. Ini merupakan tampilan dari Update data
 
+      ![34](https://user-images.githubusercontent.com/62318886/87301389-b2b16780-c539-11ea-9287-73883201cea5.PNG)
 
+      ![35](https://user-images.githubusercontent.com/62318886/87301360-a4fbe200-c539-11ea-93f2-17fd20e6088f.PNG)
+
+       
 
 3. Delete - Mengapus Data
 
