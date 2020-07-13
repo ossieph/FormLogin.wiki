@@ -65,7 +65,7 @@ Langkah - Langkah membuat Aplikasi CRUD Codeigniter
 
       ![36](https://user-images.githubusercontent.com/62318886/87302785-32d8cc80-c53c-11ea-9fb5-23b76e5c7f9e.PNG)
 
-      
+      ![37](https://user-images.githubusercontent.com/62318886/87302979-8fd48280-c53c-11ea-9bcc-a9b91c3c7d0f.PNG)
 
 4. Read - Membaca Data
 
