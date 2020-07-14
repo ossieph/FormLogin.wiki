@@ -118,9 +118,9 @@ Contoh Gambar saat menjalankan Program
 
 Permasalahan dalam Pembuatan Aplikasi CRUD:
      
-    Permasalahan yang saya alami dalam pembuatan aplikasi crud ini adalah saat saya akan mengupload projek ini ke github. Saya ingin mengupload 
-    file - file ini kedalam repository baru dengan nama "AplikasiCRUD" dengan langkah - langkah seperti sebelumnya, namun pada saat mengupload file 
-    projek ini tidak bisa masuk kedalam repository baru padahal alamat url sudah benar, file projek ini malah masuk kedalam repository LoginForm 
-    yang akibatnya file - file Aplikasi CRUD ini tercampur dengan file - file Login Form. Saya sempat bertanya kepada Asisten Praktikum dan 
-    mengikuti langkah -langkah yang diberikan oleh Asisten Praktikum namun juga belum bisa atau mungkin saya kurang. Saya juga sudah mencoba 
-    mencari solusi untuk mengatasi masalah ini diinternet namun juga belum ketemu.
+    Permasalahan yang saya alami dalam pembuatan aplikasi crud ini adalah saat saya akan mengupload projek ini ke github. Saya ingin mengupload
+    file - file ini kedalam repository baru dengan nama "AplikasiCRUD' dengan langkah - langkah seperti sebelumnya, numun pada saya mengupload  
+    file projek ini tidak bisa masuk kedalam repository baru padahal alamat url yang dituju sudah benar dan sesuai, file projek ini malah masuk    
+    kedalam repository LoginForm yang mengakibatkan file - file Aplikasi CRUD ini tercampur dengan file - file Login Form. Saya sempat bertanya 
+    kepada Asisten Praktikum dan mencoba mengikuti langkah - langkah yang diberikan oleh Asisten Praktikum namun juga belum bisa atau mungkin
+    saya yang belum begitu paham. Saya juga sudah mencoba mencari solusi masalah ini diinternet namun juga belum ketemu.
