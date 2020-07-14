@@ -115,3 +115,12 @@ Contoh Gambar saat menjalankan Program
   7. Dan ini adalah gambar data diatas yang berhasil dihapus.
 
      ![37](https://user-images.githubusercontent.com/62318886/87304810-99131e80-c53f-11ea-976f-e2e165298442.PNG)
+
+Permasalahan dalam Pembuatan Aplikasi CRUD:
+     
+    Permasalahan yang saya alami dalam pembuatan aplikasi crud ini adalah saat saya akan mengupload projek ini ke github. Saya ingin mengupload 
+    file - file ini kedalam repository baru dengan nama "AplikasiCRUD" dengan langkah - langkah seperti sebelumnya, namun pada saat mengupload file 
+    projek ini tidak bisa masuk kedalam repository baru padahal alamat url sudah benar, file projek ini malah masuk kedalam repository LoginForm 
+    yang akibatnya file - file Aplikasi CRUD ini tercampur dengan file - file Login Form. Saya sempat bertanya kepada Asisten Praktikum dan 
+    mengikuti langkah -langkah yang diberikan oleh Asisten Praktikum namun juga belum bisa atau mungkin saya kurang. Saya juga sudah mencoba 
+    mencari solusi untuk mengatasi masalah ini diinternet namun juga belum ketemu.
