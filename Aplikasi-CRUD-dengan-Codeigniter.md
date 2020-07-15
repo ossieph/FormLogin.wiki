@@ -120,4 +120,6 @@ Permasalahan dalam Pembuatan Aplikasi CRUD:
      
     Permasalahan yang saya alami dalam pembuatan Aplikasi CRUD ini adalah saat saya akan mengupload projek ini ke github.
     Saya ingin mengupload file - file ini kedalam repository baru dengan nama "AplikasiCrud" dengan langkah - langkah seperti 
-    sebelumnya, namun pada saat mengupload file projek ini tidak bisa masuk kedalam repository baru padahal alamat URL
+    sebelumnya, namun pada saat mengupload file projek ini tidak bisa masuk kedalam repository baru padahal alamat URL yang dituju sudah benar
+    dan sesuai, file projek Aplikasi CRUd ini malah masuk kedalam repository LoginForm yang mengakibatkan file - file Aplikasi CRUD ini tercampur 
+    denagn file - file Login Form.
